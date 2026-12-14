@@ -1,0 +1,113 @@
+{
+  "experiment": "Frozen ModernBERT and SigLIP2, official human-only article splits, up to two images per article",
+  "device": "cuda",
+  "sizes": {
+    "train": 4154,
+    "val": 463,
+    "test": 1159
+  },
+  "no_readable_image": 0,
+  "test_novel_exact_text_count": 1140,
+  "text_only": {
+    "C": 100,
+    "validation_macro_f1": 0.876969932342661,
+    "test": {
+      "macro_f1": 0.8612230684475848,
+      "accuracy": 0.90595340811044,
+      "unreliable_f1": 0.782435129740519,
+      "confusion_matrix_label_order_0_1": [
+        [
+          196,
+          31
+        ],
+        [
+          78,
+          854
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.8522949204239775,
+      "accuracy": 0.9043859649122807,
+      "unreliable_f1": 0.7645788336933045,
+      "confusion_matrix_label_order_0_1": [
+        [
+          177,
+          31
+        ],
+        [
+          78,
+          854
+        ]
+      ]
+    }
+  },
+  "image_only": {
+    "C": 1,
+    "validation_macro_f1": 0.8177080205267828,
+    "test": {
+      "macro_f1": 0.8086973082783139,
+      "accuracy": 0.8654012079378774,
+      "unreliable_f1": 0.7045454545454546,
+      "confusion_matrix_label_order_0_1": [
+        [
+          186,
+          41
+        ],
+        [
+          115,
+          817
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.7972409075361988,
+      "accuracy": 0.8631578947368421,
+      "unreliable_f1": 0.6816326530612244,
+      "confusion_matrix_label_order_0_1": [
+        [
+          167,
+          41
+        ],
+        [
+          115,
+          817
+        ]
+      ]
+    }
+  },
+  "fusion": {
+    "C": 100,
+    "validation_macro_f1": 0.8724517906336089,
+    "test": {
+      "macro_f1": 0.8826083064804869,
+      "accuracy": 0.9257981018119068,
+      "unreliable_f1": 0.8114035087719298,
+      "confusion_matrix_label_order_0_1": [
+        [
+          185,
+          42
+        ],
+        [
+          44,
+          888
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.8740357386973929,
+      "accuracy": 0.9245614035087719,
+      "unreliable_f1": 0.7942583732057417,
+      "confusion_matrix_label_order_0_1": [
+        [
+          166,
+          42
+        ],
+        [
+          44,
+          888
+        ]
+      ]
+    }
+  }
+}

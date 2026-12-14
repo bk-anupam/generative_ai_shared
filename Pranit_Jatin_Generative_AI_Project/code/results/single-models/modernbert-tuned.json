@@ -1,0 +1,53 @@
+{
+  "name": "modernbert-tuned",
+  "protocol": "Supervised standalone text classifier",
+  "partition_sha256": "d6fcd336057f9fefa90107dbe17cd9091d456472b0e90a718209c871e944536a",
+  "test_count": 1159,
+  "novel_test_count": 1140,
+  "device": "NVIDIA RTX 5000 Ada Generation",
+  "settings": {
+    "selected": {
+      "epoch": 3,
+      "validation_macro_f1": 0.9389575764678308,
+      "threshold": 0.275
+    },
+    "max_text_tokens": 256
+  },
+  "test": {
+    "macro_f1": 0.937183817449875,
+    "accuracy": 0.9594477998274374,
+    "unreliable_f1": 0.8997867803837953,
+    "confusion_matrix_label_order_0_1": [
+      [
+        211,
+        16
+      ],
+      [
+        31,
+        901
+      ]
+    ]
+  },
+  "test_novel_exact_text": {
+    "macro_f1": 0.9327660653090213,
+    "accuracy": 0.9587719298245614,
+    "unreliable_f1": 0.8909512761020881,
+    "confusion_matrix_label_order_0_1": [
+      [
+        192,
+        16
+      ],
+      [
+        31,
+        901
+      ]
+    ]
+  },
+  "paired_vs_tfidf": {
+    "macro_f1_delta": 0.025066741320060038,
+    "paired_bootstrap_95": [
+      0.0032399474348089406,
+      0.048202901224472065
+    ]
+  }
+}

@@ -1,0 +1,1183 @@
+{
+  "task": "MM-Health Task 1 reliability, original human content, supervised comparison",
+  "partition_sha256": "d6fcd336057f9fefa90107dbe17cd9091d456472b0e90a718209c871e944536a",
+  "sizes": {
+    "train": 4154,
+    "val": 463,
+    "test": 1159
+  },
+  "max_images": 5,
+  "max_neural_tokens": 256,
+  "missing_image_groups": {
+    "siglip2": 0,
+    "dinov2": 0
+  },
+  "device": "NVIDIA RTX 5000 Ada Generation",
+  "feature_dtype": "bfloat16",
+  "selected_on_validation": "Text ensemble + GTE ModernBERT + DINOv2",
+  "selected_multimodal_on_validation": "Text ensemble + GTE ModernBERT + DINOv2",
+  "novel_exact_text_count": 1140,
+  "paired_delta": {
+    "Text ensemble + GTE ModernBERT + DINOv2": {
+      "against": "Original TF-IDF baseline",
+      "macro_f1_delta": 0.033100446700156105,
+      "paired_bootstrap_95": [
+        0.017662663894927665,
+        0.05016929524849
+      ]
+    }
+  },
+  "models": {
+    "ModernBERT": {
+      "validation_macro_f1": 0.8974211272598369,
+      "threshold": 0.375,
+      "configuration": {
+        "C": 100,
+        "components": [
+          "modernbert"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8709627895148258,
+        "accuracy": 0.9180327868852459,
+        "unreliable_f1": 0.7930283224400871,
+        "confusion_matrix_label_order_0_1": [
+          [
+            182,
+            45
+          ],
+          [
+            50,
+            882
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8633295751942414,
+        "accuracy": 0.9175438596491228,
+        "unreliable_f1": 0.7772511848341233,
+        "confusion_matrix_label_order_0_1": [
+          [
+            164,
+            44
+          ],
+          [
+            50,
+            882
+          ]
+        ]
+      }
+    },
+    "GTE ModernBERT": {
+      "validation_macro_f1": 0.8615238720501879,
+      "threshold": 0.35,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "gte"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8930292431749733,
+        "accuracy": 0.9344262295081968,
+        "unreliable_f1": 0.8264840182648402,
+        "confusion_matrix_label_order_0_1": [
+          [
+            181,
+            46
+          ],
+          [
+            30,
+            902
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8865263663619025,
+        "accuracy": 0.9342105263157895,
+        "unreliable_f1": 0.8129675810473815,
+        "confusion_matrix_label_order_0_1": [
+          [
+            163,
+            45
+          ],
+          [
+            30,
+            902
+          ]
+        ]
+      }
+    },
+    "Qwen3 Embedding": {
+      "validation_macro_f1": 0.8587183958151701,
+      "threshold": 0.35,
+      "configuration": {
+        "C": 100,
+        "components": [
+          "qwen-embedding"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8641869218614066,
+        "accuracy": 0.91458153580673,
+        "unreliable_f1": 0.7814569536423841,
+        "confusion_matrix_label_order_0_1": [
+          [
+            177,
+            50
+          ],
+          [
+            49,
+            883
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8541813366064795,
+        "accuracy": 0.9131578947368421,
+        "unreliable_f1": 0.7614457831325301,
+        "confusion_matrix_label_order_0_1": [
+          [
+            158,
+            50
+          ],
+          [
+            49,
+            883
+          ]
+        ]
+      }
+    },
+    "SigLIP2": {
+      "validation_macro_f1": 0.8488731834695731,
+      "threshold": 0.42500000000000004,
+      "configuration": {
+        "C": 1,
+        "components": [
+          "siglip2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8426966817990359,
+        "accuracy": 0.899913718723037,
+        "unreliable_f1": 0.7478260869565218,
+        "confusion_matrix_label_order_0_1": [
+          [
+            172,
+            55
+          ],
+          [
+            61,
+            871
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8313428800269362,
+        "accuracy": 0.8982456140350877,
+        "unreliable_f1": 0.7251184834123223,
+        "confusion_matrix_label_order_0_1": [
+          [
+            153,
+            55
+          ],
+          [
+            61,
+            871
+          ]
+        ]
+      }
+    },
+    "DINOv2": {
+      "validation_macro_f1": 0.8230771582293959,
+      "threshold": 0.375,
+      "configuration": {
+        "C": 1,
+        "components": [
+          "dinov2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.803354234343129,
+        "accuracy": 0.8817946505608283,
+        "unreliable_f1": 0.6791569086651054,
+        "confusion_matrix_label_order_0_1": [
+          [
+            145,
+            82
+          ],
+          [
+            55,
+            877
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.791632536735089,
+        "accuracy": 0.881578947368421,
+        "unreliable_f1": 0.6547314578005116,
+        "confusion_matrix_label_order_0_1": [
+          [
+            128,
+            80
+          ],
+          [
+            55,
+            877
+          ]
+        ]
+      }
+    },
+    "Fine-tuned ModernBERT embeddings": {
+      "validation_macro_f1": 0.9457400679714051,
+      "threshold": 0.7,
+      "configuration": {
+        "C": 100,
+        "components": [
+          "modernbert-tuned"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9318377593605026,
+        "accuracy": 0.9559965487489215,
+        "unreliable_f1": 0.8912579957356077,
+        "confusion_matrix_label_order_0_1": [
+          [
+            209,
+            18
+          ],
+          [
+            33,
+            899
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9270440283140444,
+        "accuracy": 0.9552631578947368,
+        "unreliable_f1": 0.8816705336426914,
+        "confusion_matrix_label_order_0_1": [
+          [
+            190,
+            18
+          ],
+          [
+            33,
+            899
+          ]
+        ]
+      }
+    },
+    "Fine-tuned ModernBERT": {
+      "validation_macro_f1": 0.9389575764678308,
+      "threshold": 0.275,
+      "configuration": {
+        "components": [
+          "modernbert-tuned-head"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.937183817449875,
+        "accuracy": 0.9594477998274374,
+        "unreliable_f1": 0.8997867803837953,
+        "confusion_matrix_label_order_0_1": [
+          [
+            211,
+            16
+          ],
+          [
+            31,
+            901
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9327660653090213,
+        "accuracy": 0.9587719298245614,
+        "unreliable_f1": 0.8909512761020881,
+        "confusion_matrix_label_order_0_1": [
+          [
+            192,
+            16
+          ],
+          [
+            31,
+            901
+          ]
+        ]
+      }
+    },
+    "ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9065087164299657,
+      "threshold": 0.3,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "modernbert",
+          "siglip2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9022173917358982,
+        "accuracy": 0.9413287316652287,
+        "unreliable_f1": 0.8403755868544601,
+        "confusion_matrix_label_order_0_1": [
+          [
+            179,
+            48
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8944007323292866,
+        "accuracy": 0.9403508771929825,
+        "unreliable_f1": 0.8247422680412371,
+        "confusion_matrix_label_order_0_1": [
+          [
+            160,
+            48
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      }
+    },
+    "ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.8991285403050109,
+      "threshold": 0.325,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "modernbert",
+          "dinov2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.884981101561495,
+        "accuracy": 0.9301121656600517,
+        "unreliable_f1": 0.812933025404157,
+        "confusion_matrix_label_order_0_1": [
+          [
+            176,
+            51
+          ],
+          [
+            30,
+            902
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8759829432897962,
+        "accuracy": 0.9289473684210526,
+        "unreliable_f1": 0.7949367088607595,
+        "confusion_matrix_label_order_0_1": [
+          [
+            157,
+            51
+          ],
+          [
+            30,
+            902
+          ]
+        ]
+      }
+    },
+    "GTE ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9004264155141088,
+      "threshold": 0.375,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "gte",
+          "siglip2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9124272440990943,
+        "accuracy": 0.9465056082830026,
+        "unreliable_f1": 0.8577981651376146,
+        "confusion_matrix_label_order_0_1": [
+          [
+            187,
+            40
+          ],
+          [
+            22,
+            910
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.905638714294106,
+        "accuracy": 0.9456140350877194,
+        "unreliable_f1": 0.8442211055276382,
+        "confusion_matrix_label_order_0_1": [
+          [
+            168,
+            40
+          ],
+          [
+            22,
+            910
+          ]
+        ]
+      }
+    },
+    "GTE ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.9009232086084618,
+      "threshold": 0.3,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "gte",
+          "dinov2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9053200968729931,
+        "accuracy": 0.9439171699741156,
+        "unreliable_f1": 0.8448687350835322,
+        "confusion_matrix_label_order_0_1": [
+          [
+            177,
+            50
+          ],
+          [
+            15,
+            917
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8975838920608858,
+        "accuracy": 0.9429824561403509,
+        "unreliable_f1": 0.8293963254593176,
+        "confusion_matrix_label_order_0_1": [
+          [
+            158,
+            50
+          ],
+          [
+            15,
+            917
+          ]
+        ]
+      }
+    },
+    "Qwen3 Embedding + SigLIP2": {
+      "validation_macro_f1": 0.8995834361655186,
+      "threshold": 0.325,
+      "configuration": {
+        "C": 100,
+        "components": [
+          "qwen-embedding",
+          "siglip2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8902700981314329,
+        "accuracy": 0.9335634167385677,
+        "unreliable_f1": 0.8213457076566125,
+        "confusion_matrix_label_order_0_1": [
+          [
+            177,
+            50
+          ],
+          [
+            27,
+            905
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8816328677127958,
+        "accuracy": 0.9324561403508772,
+        "unreliable_f1": 0.8040712468193384,
+        "confusion_matrix_label_order_0_1": [
+          [
+            158,
+            50
+          ],
+          [
+            27,
+            905
+          ]
+        ]
+      }
+    },
+    "Qwen3 Embedding + DINOv2": {
+      "validation_macro_f1": 0.8788075953721777,
+      "threshold": 0.375,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "qwen-embedding",
+          "dinov2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.8877916545648175,
+        "accuracy": 0.9309749784296808,
+        "unreliable_f1": 0.8181818181818182,
+        "confusion_matrix_label_order_0_1": [
+          [
+            180,
+            47
+          ],
+          [
+            33,
+            899
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.8791982579117193,
+        "accuracy": 0.9298245614035088,
+        "unreliable_f1": 0.8009950248756219,
+        "confusion_matrix_label_order_0_1": [
+          [
+            161,
+            47
+          ],
+          [
+            33,
+            899
+          ]
+        ]
+      }
+    },
+    "Fine-tuned ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9484964218176425,
+      "threshold": 0.375,
+      "configuration": {
+        "C": 10,
+        "components": [
+          "modernbert-tuned",
+          "siglip2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.946497878309039,
+        "accuracy": 0.9663503019844694,
+        "unreliable_f1": 0.9139072847682119,
+        "confusion_matrix_label_order_0_1": [
+          [
+            207,
+            20
+          ],
+          [
+            19,
+            913
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.942556284117704,
+        "accuracy": 0.9657894736842105,
+        "unreliable_f1": 0.9060240963855422,
+        "confusion_matrix_label_order_0_1": [
+          [
+            188,
+            20
+          ],
+          [
+            19,
+            913
+          ]
+        ]
+      }
+    },
+    "Fine-tuned ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.949338001969581,
+      "threshold": 0.55,
+      "configuration": {
+        "C": 1,
+        "components": [
+          "modernbert-tuned",
+          "dinov2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9421606346000964,
+        "accuracy": 0.9628990509059534,
+        "unreliable_f1": 0.9075268817204301,
+        "confusion_matrix_label_order_0_1": [
+          [
+            211,
+            16
+          ],
+          [
+            27,
+            905
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9380459056836752,
+        "accuracy": 0.962280701754386,
+        "unreliable_f1": 0.8992974238875878,
+        "confusion_matrix_label_order_0_1": [
+          [
+            192,
+            16
+          ],
+          [
+            27,
+            905
+          ]
+        ]
+      }
+    },
+    "All semantic encoders": {
+      "validation_macro_f1": 0.9521298593879239,
+      "threshold": 0.475,
+      "configuration": {
+        "C": 0.1,
+        "components": [
+          "modernbert",
+          "gte",
+          "qwen-embedding",
+          "siglip2",
+          "dinov2",
+          "modernbert-tuned"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9452175228299711,
+        "accuracy": 0.9654874892148404,
+        "unreliable_f1": 0.9118942731277533,
+        "confusion_matrix_label_order_0_1": [
+          [
+            207,
+            20
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9411934631891714,
+        "accuracy": 0.9649122807017544,
+        "unreliable_f1": 0.9038461538461539,
+        "confusion_matrix_label_order_0_1": [
+          [
+            188,
+            20
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      }
+    },
+    "Word + character TF-IDF": {
+      "validation_macro_f1": 0.9517277330950253,
+      "threshold": 0.675,
+      "configuration": {
+        "C": 100,
+        "components": [
+          "word-tfidf",
+          "char-tfidf"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.912990165411276,
+        "accuracy": 0.9456427955133736,
+        "unreliable_f1": 0.8596881959910914,
+        "confusion_matrix_label_order_0_1": [
+          [
+            193,
+            34
+          ],
+          [
+            29,
+            903
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.906503731649307,
+        "accuracy": 0.9447368421052632,
+        "unreliable_f1": 0.8467153284671532,
+        "confusion_matrix_label_order_0_1": [
+          [
+            174,
+            34
+          ],
+          [
+            29,
+            903
+          ]
+        ]
+      }
+    },
+    "TF-IDF + Fine-tuned ModernBERT": {
+      "validation_macro_f1": 0.9586237712243074,
+      "threshold": 0.625,
+      "configuration": {
+        "lexical_weight": 0.75,
+        "components": [
+          "Word + character TF-IDF",
+          "Fine-tuned ModernBERT"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9342610273959653,
+        "accuracy": 0.9585849870578085,
+        "unreliable_f1": 0.8942731277533039,
+        "confusion_matrix_label_order_0_1": [
+          [
+            203,
+            24
+          ],
+          [
+            24,
+            908
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9294321558270056,
+        "accuracy": 0.9578947368421052,
+        "unreliable_f1": 0.8846153846153846,
+        "confusion_matrix_label_order_0_1": [
+          [
+            184,
+            24
+          ],
+          [
+            24,
+            908
+          ]
+        ]
+      }
+    },
+    "Text ensemble + ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9619109585455417,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.1,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "ModernBERT + SigLIP2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9359249858182622,
+        "accuracy": 0.9603106125970664,
+        "unreliable_f1": 0.8963963963963963,
+        "confusion_matrix_label_order_0_1": [
+          [
+            199,
+            28
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9310765413146453,
+        "accuracy": 0.9596491228070175,
+        "unreliable_f1": 0.8866995073891626,
+        "confusion_matrix_label_order_0_1": [
+          [
+            180,
+            28
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      }
+    },
+    "Text ensemble + ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.9625429325802205,
+      "threshold": 0.6000000000000001,
+      "configuration": {
+        "dense_weight": 0.25,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "ModernBERT + DINOv2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9428581490350754,
+        "accuracy": 0.9637618636755824,
+        "unreliable_f1": 0.9082969432314411,
+        "confusion_matrix_label_order_0_1": [
+          [
+            208,
+            19
+          ],
+          [
+            23,
+            909
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9387096774193548,
+        "accuracy": 0.9631578947368421,
+        "unreliable_f1": 0.9,
+        "confusion_matrix_label_order_0_1": [
+          [
+            189,
+            19
+          ],
+          [
+            23,
+            909
+          ]
+        ]
+      }
+    },
+    "Text ensemble + GTE ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9655198093535895,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.25,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "GTE ModernBERT + SigLIP2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9461367690641233,
+        "accuracy": 0.9663503019844694,
+        "unreliable_f1": 0.9131403118040089,
+        "confusion_matrix_label_order_0_1": [
+          [
+            205,
+            22
+          ],
+          [
+            17,
+            915
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9421213576876662,
+        "accuracy": 0.9657894736842105,
+        "unreliable_f1": 0.9051094890510949,
+        "confusion_matrix_label_order_0_1": [
+          [
+            186,
+            22
+          ],
+          [
+            17,
+            915
+          ]
+        ]
+      }
+    },
+    "Text ensemble + GTE ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.9690978530905855,
+      "threshold": 0.6000000000000001,
+      "configuration": {
+        "dense_weight": 0.25,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "GTE ModernBERT + DINOv2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9452175228299711,
+        "accuracy": 0.9654874892148404,
+        "unreliable_f1": 0.9118942731277533,
+        "confusion_matrix_label_order_0_1": [
+          [
+            207,
+            20
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9411934631891714,
+        "accuracy": 0.9649122807017544,
+        "unreliable_f1": 0.9038461538461539,
+        "confusion_matrix_label_order_0_1": [
+          [
+            188,
+            20
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      }
+    },
+    "Text ensemble + Qwen3 Embedding + SigLIP2": {
+      "validation_macro_f1": 0.9652256203809408,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.1,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "Qwen3 Embedding + SigLIP2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9361441684872178,
+        "accuracy": 0.9603106125970664,
+        "unreliable_f1": 0.8968609865470852,
+        "confusion_matrix_label_order_0_1": [
+          [
+            200,
+            27
+          ],
+          [
+            19,
+            913
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9313411261940674,
+        "accuracy": 0.9596491228070175,
+        "unreliable_f1": 0.8872549019607843,
+        "confusion_matrix_label_order_0_1": [
+          [
+            181,
+            27
+          ],
+          [
+            19,
+            913
+          ]
+        ]
+      }
+    },
+    "Text ensemble + Qwen3 Embedding + DINOv2": {
+      "validation_macro_f1": 0.9615834295067623,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.25,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "Qwen3 Embedding + DINOv2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9393338091839163,
+        "accuracy": 0.9620362381363244,
+        "unreliable_f1": 0.9022222222222223,
+        "confusion_matrix_label_order_0_1": [
+          [
+            203,
+            24
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.934824639820378,
+        "accuracy": 0.9614035087719298,
+        "unreliable_f1": 0.8932038834951457,
+        "confusion_matrix_label_order_0_1": [
+          [
+            184,
+            24
+          ],
+          [
+            20,
+            912
+          ]
+        ]
+      }
+    },
+    "Text ensemble + Fine-tuned ModernBERT + SigLIP2": {
+      "validation_macro_f1": 0.9619109585455417,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.1,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "Fine-tuned ModernBERT + SigLIP2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9418950534759358,
+        "accuracy": 0.9637618636755824,
+        "unreliable_f1": 0.90625,
+        "confusion_matrix_label_order_0_1": [
+          [
+            203,
+            24
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9375505412808138,
+        "accuracy": 0.9631578947368421,
+        "unreliable_f1": 0.8975609756097561,
+        "confusion_matrix_label_order_0_1": [
+          [
+            184,
+            24
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      }
+    },
+    "Text ensemble + Fine-tuned ModernBERT + DINOv2": {
+      "validation_macro_f1": 0.9652256203809408,
+      "threshold": 0.575,
+      "configuration": {
+        "dense_weight": 0.1,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "Fine-tuned ModernBERT + DINOv2"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9404103848089944,
+        "accuracy": 0.9628990509059534,
+        "unreliable_f1": 0.9038031319910514,
+        "confusion_matrix_label_order_0_1": [
+          [
+            202,
+            25
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9359415816496546,
+        "accuracy": 0.962280701754386,
+        "unreliable_f1": 0.8948655256723717,
+        "confusion_matrix_label_order_0_1": [
+          [
+            183,
+            25
+          ],
+          [
+            18,
+            914
+          ]
+        ]
+      }
+    },
+    "Text ensemble + All semantic encoders": {
+      "validation_macro_f1": 0.9646154316458792,
+      "threshold": 0.375,
+      "configuration": {
+        "dense_weight": 0.55,
+        "components": [
+          "TF-IDF + Fine-tuned ModernBERT",
+          "All semantic encoders"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.9506506714744701,
+        "accuracy": 0.9698015530629853,
+        "unreliable_f1": 0.919908466819222,
+        "confusion_matrix_label_order_0_1": [
+          [
+            201,
+            26
+          ],
+          [
+            9,
+            923
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9468367889420521,
+        "accuracy": 0.9692982456140351,
+        "unreliable_f1": 0.9122807017543859,
+        "confusion_matrix_label_order_0_1": [
+          [
+            182,
+            26
+          ],
+          [
+            9,
+            923
+          ]
+        ]
+      }
+    },
+    "Original TF-IDF baseline": {
+      "validation_macro_f1": 0.9221539496209342,
+      "threshold": 0.5,
+      "configuration": {
+        "components": [
+          "saved baseline"
+        ]
+      },
+      "test": {
+        "macro_f1": 0.912117076129815,
+        "accuracy": 0.9465056082830026,
+        "unreliable_f1": 0.8571428571428571,
+        "confusion_matrix_label_order_0_1": [
+          [
+            186,
+            41
+          ],
+          [
+            21,
+            911
+          ]
+        ]
+      },
+      "test_novel_exact_text": {
+        "macro_f1": 0.9052628192755581,
+        "accuracy": 0.9456140350877194,
+        "unreliable_f1": 0.8434343434343434,
+        "confusion_matrix_label_order_0_1": [
+          [
+            167,
+            41
+          ],
+          [
+            21,
+            911
+          ]
+        ]
+      }
+    }
+  },
+  "paired_vs_previous_fusion": {
+    "Text ensemble + GTE ModernBERT + DINOv2": {
+      "macro_f1_delta": 0.06260921634948413,
+      "paired_bootstrap_95": [
+        0.03910680450185371,
+        0.08668572421500041
+      ]
+    }
+  }
+}

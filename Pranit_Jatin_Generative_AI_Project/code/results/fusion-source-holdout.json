@@ -1,0 +1,179 @@
+{
+  "experiment": "Frozen ModernBERT and SigLIP2, official human-only article splits, up to two images per article",
+  "device": "cuda",
+  "sizes": {
+    "train": 4154,
+    "val": 463,
+    "test": 1159
+  },
+  "no_readable_image": 0,
+  "test_novel_exact_text_count": 1140,
+  "text_only": {
+    "C": 100,
+    "validation_macro_f1": 0.876969932342661,
+    "test": {
+      "macro_f1": 0.8612230684475848,
+      "accuracy": 0.90595340811044,
+      "unreliable_f1": 0.782435129740519,
+      "confusion_matrix_label_order_0_1": [
+        [
+          196,
+          31
+        ],
+        [
+          78,
+          854
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.8522949204239775,
+      "accuracy": 0.9043859649122807,
+      "unreliable_f1": 0.7645788336933045,
+      "confusion_matrix_label_order_0_1": [
+        [
+          177,
+          31
+        ],
+        [
+          78,
+          854
+        ]
+      ]
+    }
+  },
+  "image_only": {
+    "C": 1,
+    "validation_macro_f1": 0.8177080205267828,
+    "test": {
+      "macro_f1": 0.8086973082783139,
+      "accuracy": 0.8654012079378774,
+      "unreliable_f1": 0.7045454545454546,
+      "confusion_matrix_label_order_0_1": [
+        [
+          186,
+          41
+        ],
+        [
+          115,
+          817
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.7972409075361988,
+      "accuracy": 0.8631578947368421,
+      "unreliable_f1": 0.6816326530612244,
+      "confusion_matrix_label_order_0_1": [
+        [
+          167,
+          41
+        ],
+        [
+          115,
+          817
+        ]
+      ]
+    }
+  },
+  "fusion": {
+    "C": 100,
+    "validation_macro_f1": 0.8724517906336089,
+    "test": {
+      "macro_f1": 0.8826083064804869,
+      "accuracy": 0.9257981018119068,
+      "unreliable_f1": 0.8114035087719298,
+      "confusion_matrix_label_order_0_1": [
+        [
+          185,
+          42
+        ],
+        [
+          44,
+          888
+        ]
+      ]
+    },
+    "test_novel_exact_text": {
+      "macro_f1": 0.8740357386973929,
+      "accuracy": 0.9245614035087719,
+      "unreliable_f1": 0.7942583732057417,
+      "confusion_matrix_label_order_0_1": [
+        [
+          166,
+          42
+        ],
+        [
+          44,
+          888
+        ]
+      ]
+    }
+  },
+  "source_holdout": {
+    "MM-COVID19": {
+      "n": 276,
+      "macro_f1": 0.7828721275274308,
+      "accuracy": 0.7934782608695652,
+      "unreliable_f1": 0.7348837209302326,
+      "confusion_matrix_label_order_0_1": [
+        [
+          79,
+          15
+        ],
+        [
+          42,
+          140
+        ]
+      ]
+    },
+    "MMCoVar": {
+      "n": 320,
+      "macro_f1": 0.673802242609582,
+      "accuracy": 0.815625,
+      "unreliable_f1": 0.45871559633027525,
+      "confusion_matrix_label_order_0_1": [
+        [
+          25,
+          15
+        ],
+        [
+          44,
+          236
+        ]
+      ]
+    },
+    "Med-MMHL": {
+      "n": 286,
+      "macro_f1": 0.822282980177717,
+      "accuracy": 0.8601398601398601,
+      "unreliable_f1": 0.7402597402597403,
+      "confusion_matrix_label_order_0_1": [
+        [
+          57,
+          4
+        ],
+        [
+          36,
+          189
+        ]
+      ]
+    },
+    "ReCOVery": {
+      "n": 277,
+      "macro_f1": 0.6746535118628142,
+      "accuracy": 0.8375451263537906,
+      "unreliable_f1": 0.4444444444444444,
+      "confusion_matrix_label_order_0_1": [
+        [
+          18,
+          14
+        ],
+        [
+          31,
+          214
+        ]
+      ]
+    }
+  }
+}
