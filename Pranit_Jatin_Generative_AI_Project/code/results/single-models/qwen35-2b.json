@@ -1,0 +1,49 @@
+{
+  "name": "qwen35-2b",
+  "protocol": "Standalone multimodal zero-shot",
+  "partition_sha256": "d6fcd336057f9fefa90107dbe17cd9091d456472b0e90a718209c871e944536a",
+  "test_count": 1159,
+  "novel_test_count": 1140,
+  "device": "NVIDIA RTX 5000 Ada Generation",
+  "settings": {
+    "protocol": "Zero-shot, upstream non-OpenAI Task 1 text-and-image prompt",
+    "image_max_side": 224,
+    "max_images": 5,
+    "articles_with_images": 1159,
+    "max_text_tokens": 4096,
+    "truncated_articles": 19,
+    "invalid_predictions": 0,
+    "max_new_tokens": 12,
+    "generation": "greedy"
+  },
+  "test": {
+    "macro_f1": 0.4771314205095395,
+    "accuracy": 0.8101811906816221,
+    "unreliable_f1": 0.05982905982905983,
+    "confusion_matrix_label_order_0_1": [
+      [
+        7,
+        220
+      ],
+      [
+        0,
+        932
+      ]
+    ]
+  },
+  "test_novel_exact_text": {
+    "macro_f1": 0.47915064552026126,
+    "accuracy": 0.8228070175438597,
+    "unreliable_f1": 0.056074766355140186,
+    "confusion_matrix_label_order_0_1": [
+      [
+        6,
+        202
+      ],
+      [
+        0,
+        932
+      ]
+    ]
+  }
+}

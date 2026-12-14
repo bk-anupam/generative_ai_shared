@@ -1,0 +1,7 @@
+{
+  "name": "health-claim-auditor",
+  "private": true,
+  "scripts": {"build": "tailwindcss -i frontend/styles.css -o public/app.css --minify && esbuild frontend/app.jsx --bundle --minify --jsx=automatic --outfile=public/app.js"},
+  "dependencies": {"framer-motion":"^12.23.0","lucide-react":"^0.468.0","react":"^19.1.0","react-dom":"^19.1.0"},
+  "devDependencies": {"@tailwindcss/cli":"^4.1.0","esbuild":"^0.25.0","tailwindcss":"^4.1.0"}
+}

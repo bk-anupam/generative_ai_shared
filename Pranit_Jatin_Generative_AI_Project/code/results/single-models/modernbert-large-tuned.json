@@ -1,0 +1,61 @@
+{
+  "name": "modernbert-large-tuned",
+  "protocol": "Supervised standalone text classifier",
+  "partition_sha256": "d6fcd336057f9fefa90107dbe17cd9091d456472b0e90a718209c871e944536a",
+  "test_count": 1159,
+  "novel_test_count": 1140,
+  "device": "NVIDIA RTX 5000 Ada Generation",
+  "settings": {
+    "selected": {
+      "epoch": 3,
+      "validation_macro_f1": 0.9615834295067623,
+      "threshold": 0.575
+    },
+    "max_text_tokens": 256
+  },
+  "test": {
+    "macro_f1": 0.9647504796246215,
+    "accuracy": 0.9784296807592753,
+    "unreliable_f1": 0.9427917620137299,
+    "confusion_matrix_label_order_0_1": [
+      [
+        206,
+        21
+      ],
+      [
+        4,
+        928
+      ]
+    ]
+  },
+  "test_novel_exact_text": {
+    "macro_f1": 0.9620262778157515,
+    "accuracy": 0.9780701754385965,
+    "unreliable_f1": 0.9373433583959899,
+    "confusion_matrix_label_order_0_1": [
+      [
+        187,
+        21
+      ],
+      [
+        4,
+        928
+      ]
+    ]
+  },
+  "paired_vs_tfidf": {
+    "macro_f1_delta": 0.0526334034948065,
+    "paired_bootstrap_95": [
+      0.03235594073661575,
+      0.07311048627197311
+    ]
+  },
+  "paired_vs_deployed_ensemble": {
+    "against": "Text ensemble + GTE ModernBERT + DINOv2",
+    "macro_f1_delta": 0.01953295679465039,
+    "paired_bootstrap_95": [
+      0.003464031356769701,
+      0.03603218603065045
+    ]
+  }
+}

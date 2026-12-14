@@ -1,0 +1,136 @@
+{
+  "experiment": "Human original text only, article-level labels, official split",
+  "counts_by_label": {
+    "train": {
+      "1": 3345,
+      "0": 809
+    },
+    "val": {
+      "1": 373,
+      "0": 90
+    },
+    "test": {
+      "1": 932,
+      "0": 227
+    }
+  },
+  "exact_normalized_text_overlap": {
+    "train_val": 4,
+    "train_test": 13,
+    "val_test": 3
+  },
+  "regularization_selected_on_validation": 10.0,
+  "validation_macro_f1": 0.9221539496209342,
+  "test_majority": {
+    "macro_f1": 0.44571975131516023,
+    "accuracy": 0.8041415012942191,
+    "unreliable_f1": 0.0,
+    "confusion_matrix_label_order_0_1": [
+      [
+        0,
+        227
+      ],
+      [
+        0,
+        932
+      ]
+    ]
+  },
+  "test_tfidf": {
+    "macro_f1": 0.912117076129815,
+    "accuracy": 0.9465056082830026,
+    "unreliable_f1": 0.8571428571428571,
+    "confusion_matrix_label_order_0_1": [
+      [
+        186,
+        41
+      ],
+      [
+        21,
+        911
+      ]
+    ]
+  },
+  "test_new_text_count": 1140,
+  "test_new_text_tfidf": {
+    "macro_f1": 0.9052628192755581,
+    "accuracy": 0.9456140350877194,
+    "unreliable_f1": 0.8434343434343434,
+    "confusion_matrix_label_order_0_1": [
+      [
+        167,
+        41
+      ],
+      [
+        21,
+        911
+      ]
+    ]
+  },
+  "source_holdout_fixed_c_1": {
+    "Med-MMHL": {
+      "n": 286,
+      "macro_f1": 0.9008463342510451,
+      "accuracy": 0.9405594405594405,
+      "unreliable_f1": 0.8380952380952381,
+      "confusion_matrix_label_order_0_1": [
+        [
+          44,
+          17
+        ],
+        [
+          0,
+          225
+        ]
+      ]
+    },
+    "MM-COVID19": {
+      "n": 276,
+      "macro_f1": 0.782532791570751,
+      "accuracy": 0.8152173913043478,
+      "unreliable_f1": 0.6982248520710059,
+      "confusion_matrix_label_order_0_1": [
+        [
+          59,
+          35
+        ],
+        [
+          16,
+          166
+        ]
+      ]
+    },
+    "ReCOVery": {
+      "n": 277,
+      "macro_f1": 0.6415950790115601,
+      "accuracy": 0.779783393501805,
+      "unreliable_f1": 0.41904761904761906,
+      "confusion_matrix_label_order_0_1": [
+        [
+          22,
+          10
+        ],
+        [
+          51,
+          194
+        ]
+      ]
+    },
+    "MMCoVar": {
+      "n": 320,
+      "macro_f1": 0.6218288775670991,
+      "accuracy": 0.71875,
+      "unreliable_f1": 0.43037974683544306,
+      "confusion_matrix_label_order_0_1": [
+        [
+          34,
+          6
+        ],
+        [
+          84,
+          196
+        ]
+      ]
+    }
+  }
+}
