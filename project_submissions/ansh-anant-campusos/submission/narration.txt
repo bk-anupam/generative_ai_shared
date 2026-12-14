@@ -1,0 +1,16 @@
+From a campus issue photo to a verified repair. Meet Campus O S A I, an AI-powered campus operations platform built around the Bennett University student experience.
+Campus complaints can start in separate inboxes and portals. Students have to find the right department, write the message, and chase updates. A wrong turn can delay the repair and leave everyone wondering who owns it.
+The student starts in one portal, where they can report an issue and follow their existing requests.
+Here, a student supplies a photo of damaged furniture and a short description. We cut ahead to previously recorded evidence from a real local Gemma Three analysis.
+The analysis suggests furniture damage. Investigation and priority assessment help the student review the issue and check the evidence.
+The system retrieves published campus guidance and shows citations. The student confirms the room, and campus policy recommends the facilities team.
+The student can edit the complaint and review the recipient. They explicitly approve the final message before internal delivery.
+In this recorded demo run, the report reaches the facilities queue. Staff can open the assigned work order, acknowledge it, and start work.
+Staff can update progress, request clarification when needed, and attach evidence when asking the student to verify the repair.
+The student can review the reported issue alongside the completion evidence. An AI comparison is advisory. The student decides whether to confirm the repair or reopen the request.
+Administrators can see campus incident counts and operational status.
+Campus Explorer shows issues by location.
+Teams can publish guidance, and authorized search helps find records.
+Agent Studio shows the recorded stages of an actual run.
+Next J S calls Fast A P I, backed by PostgreSQL. Workers run Gemma Three through Ollama. Retrieval supplies guidance, policy routes requests, and approval stays with the student. Role checks protect access. Backend and frontend regression suites passed.
+With clearer ownership and visible progress, CampusOS could improve the campus repair experience. Campus O S A I. One campus. One intelligent workspace.

@@ -1,0 +1,123 @@
+1
+00:00:00,320 --> 00:00:05,420
+From a campus issue photo to a verified repair. Meet Campus O S A I, an AI-powered campus
+
+2
+00:00:05,420 --> 00:00:09,727
+operations platform built around the Bennett University student experience.
+
+3
+00:00:10,320 --> 00:00:15,090
+Campus complaints can start in separate inboxes and portals. Students have to find the
+
+4
+00:00:15,090 --> 00:00:20,024
+right department, write the message, and chase updates. A wrong turn can delay the repair
+
+5
+00:00:20,024 --> 00:00:22,327
+and leave everyone wondering who owns it.
+
+6
+00:00:25,320 --> 00:00:30,147
+The student starts in one portal, where they can report an issue and follow their existing
+
+7
+00:00:30,147 --> 00:00:30,677
+requests.
+
+8
+00:00:33,320 --> 00:00:38,576
+Here, a student supplies a photo of damaged furniture and a short description. We cut ahead
+
+9
+00:00:38,576 --> 00:00:42,689
+to previously recorded evidence from a real local Gemma Three analysis.
+
+10
+00:00:45,320 --> 00:00:50,057
+The analysis suggests furniture damage. Investigation and priority assessment help the
+
+11
+00:00:50,057 --> 00:00:52,724
+student review the issue and check the evidence.
+
+12
+00:00:53,320 --> 00:00:58,341
+The system retrieves published campus guidance and shows citations. The student confirms
+
+13
+00:00:58,341 --> 00:01:01,726
+the room, and campus policy recommends the facilities team.
+
+14
+00:01:02,320 --> 00:01:07,193
+The student can edit the complaint and review the recipient. They explicitly approve the
+
+15
+00:01:07,193 --> 00:01:09,383
+final message before internal delivery.
+
+16
+00:01:10,320 --> 00:01:15,217
+In this recorded demo run, the report reaches the facilities queue. Staff can open the
+
+17
+00:01:15,217 --> 00:01:18,200
+assigned work order, acknowledge it, and start work.
+
+18
+00:01:20,320 --> 00:01:25,367
+Staff can update progress, request clarification when needed, and attach evidence when
+
+19
+00:01:25,367 --> 00:01:27,746
+asking the student to verify the repair.
+
+20
+00:01:30,320 --> 00:01:35,128
+The student can review the reported issue alongside the completion evidence. An AI
+
+21
+00:01:35,128 --> 00:01:40,225
+comparison is advisory. The student decides whether to confirm the repair or reopen the
+
+22
+00:01:40,225 --> 00:01:40,746
+request.
+
+23
+00:01:45,320 --> 00:01:49,630
+Administrators can see campus incident counts and operational status.
+
+24
+00:01:50,320 --> 00:01:53,147
+Campus Explorer shows issues by location.
+
+25
+00:01:55,320 --> 00:01:59,386
+Teams can publish guidance, and authorized search helps find records.
+
+26
+00:02:00,320 --> 00:02:04,033
+Agent Studio shows the recorded stages of an actual run.
+
+27
+00:02:05,320 --> 00:02:10,368
+Next J S calls Fast A P I, backed by PostgreSQL. Workers run Gemma Three through Ollama.
+
+28
+00:02:10,368 --> 00:02:15,473
+Retrieval supplies guidance, policy routes requests, and approval stays with the student.
+
+29
+00:02:15,473 --> 00:02:19,727
+Role checks protect access. Backend and frontend regression suites passed.
+
+30
+00:02:20,320 --> 00:02:25,610
+With clearer ownership and visible progress, CampusOS could improve the campus repair
+
+31
+00:02:25,610 --> 00:02:29,732
+experience. Campus O S A I. One campus. One intelligent workspace.

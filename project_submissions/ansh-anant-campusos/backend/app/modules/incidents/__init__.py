@@ -1,0 +1,1 @@
+"""Campus incident intake contracts."""
